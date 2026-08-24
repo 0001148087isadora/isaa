@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velo Engenharia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <img src="logo.png.png" alt="Velo Engenharia" class="logo">
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#inicio"   class="nav__link">Início</a></li>
+          <li><a href="#sobre"    class="nav__link">Sobre</a></li>
+          <li><a href="#solucoes" class="nav__link">Soluções</a></li>
+          <li><a href="#galeria"  class="nav__link">Galeria</a></li>
+          <li><a href="#agenda"   class="nav__link">Agenda</a></li>
+          <li><a href="#contato"  class="nav__link">Contato</a></li>
+          <li><a href="#orcamento" class="nav__link nav__link--cta">Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__overlay"></div>
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1759044814280-e2b98b9609a6?w=1600&h=900&fit=crop&auto=format"
+        alt="Obra de construção civil com guindaste e edifício moderno"
+      />
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Engenharia de excelência</p>
+        <h1 class="hero__title">Construindo o futuro<br />com precisão e confiança.</h1>
+        <p class="hero__sub">Da concepção à entrega — soluções completas em engenharia e construção para pessoas e empresas.</p>
+        <a href="#orcamento" class="btn btn--primary btn--lg">Solicitar Orçamento</a>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="section section--white" id="sobre">
+      <div class="container sobre__grid">
+        <div class="sobre__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1496564203457-11bb12075d90?w=640&h=760&fit=crop&auto=format"
+            alt="Arquitetura moderna — edifício de vidro e concreto"
+            class="sobre__img"
+          />
+        </div>
+        <div class="sobre__text">
+          <p class="section__eyebrow">Quem somos</p>
+          <h2 class="section__title">A Velo Engenharia</h2>
+          <p>A Velo Engenharia é uma empresa especializada em projetos e execução de obras civis, oferecendo soluções completas para clientes residenciais, comerciais e industriais.</p>
+          <p>Com uma equipe altamente qualificada e comprometida com a qualidade, entregamos cada projeto com rigor técnico, responsabilidade e profissionalismo — do primeiro diagnóstico até a entrega da chave.</p>
+          <ul class="sobre__list">
+            <li><span class="check">&#10003;</span> Qualidade certificada em cada etapa</li>
+            <li><span class="check">&#10003;</span> Equipe multidisciplinar experiente</li>
+            <li><span class="check">&#10003;</span> Comprometimento com prazo e orçamento</li>
+            <li><span class="check">&#10003;</span> Segurança e responsabilidade técnica</li>
+          </ul>
+          <a href="#orcamento" class="btn btn--primary">Fale com a gente</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIFERENCIAIS ===== -->
+    <section class="section section--navy">
+      <div class="container">
+        <p class="section__eyebrow section__eyebrow--gold">Por que a Velo?</p>
+        <h2 class="section__title section__title--light">Nossos diferenciais</h2>
+        <div class="cards">
+          <div class="card card--dark">
+            <div class="card__icon">&#127959;</div>
+            <h3>Qualidade</h3>
+            <p>Materiais selecionados e mão de obra especializada garantem acabamentos superiores.</p>
+          </div>
+          <div class="card card--dark">
+            <div class="card__icon">&#128200;</div>
+            <h3>Experiência</h3>
+            <p>Mais de uma década executando obras residenciais, comerciais e industriais.</p>
+          </div>
+          <div class="card card--dark">
+            <div class="card__icon">&#128274;</div>
+            <h3>Segurança</h3>
+            <p>Cumprimento rigoroso das normas técnicas e protocolos de segurança em todas as obras.</p>
+          </div>
+          <div class="card card--dark">
+            <div class="card__icon">&#9989;</div>
+            <h3>Comprometimento</h3>
+            <p>Prazos e orçamentos respeitados — transparência do início ao fim do projeto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOLUÇÕES ===== -->
+    <section class="section section--white" id="solucoes">
+      <div class="container">
+        <p class="section__eyebrow">O que fazemos</p>
+        <h2 class="section__title">Nossas soluções</h2>
+        <p class="section__sub">Atuamos em todas as etapas do seu projeto com metodologia estruturada e equipe dedicada.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step__num">01</div>
+            <h3 class="step__title">Diagnóstico</h3>
+            <p class="step__desc">Análise completa da necessidade do cliente, levantamento técnico e identificação das melhores soluções.</p>
+          </div>
+          <div class="step__arrow">&#8594;</div>
+          <div class="step">
+            <div class="step__num">02</div>
+            <h3 class="step__title">Planejamento</h3>
+            <p class="step__desc">Elaboração de projetos, cronograma detalhado e orçamento transparente para a execução da obra.</p>
+          </div>
+          <div class="step__arrow">&#8594;</div>
+          <div class="step">
+            <div class="step__num">03</div>
+            <h3 class="step__title">Execução</h3>
+            <p class="step__desc">Realização da obra com equipe qualificada, materiais de qualidade e gestão técnica permanente.</p>
+          </div>
+          <div class="step__arrow">&#8594;</div>
+          <div class="step">
+            <div class="step__num">04</div>
+            <h3 class="step__title">Controle</h3>
+            <p class="step__desc">Acompanhamento rigoroso do progresso, qualidade e conformidade com as normas técnicas vigentes.</p>
+          </div>
+          <div class="step__arrow">&#8594;</div>
+          <div class="step">
+            <div class="step__num">05</div>
+            <h3 class="step__title">Entrega</h3>
+            <p class="step__desc">Vistoria final, documentação completa e entrega do projeto com total satisfação do cliente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALERIA ===== -->
+    <section class="section section--light" id="galeria">
+      <div class="container">
+        <p class="section__eyebrow">Portfólio</p>
+        <h2 class="section__title">Obras realizadas</h2>
+        <p class="section__sub">Conheça alguns dos projetos que já entregamos com excelência e orgulho.</p>
+        <div class="gallery">
+          <div class="gallery__item" data-title="Edifício Comercial Centro" data-desc="Obra de 12 andares entregue em 18 meses no centro da cidade.">
+            <img
+              src="https://images.unsplash.com/photo-1655975719898-8f3432eed322?w=600&h=400&fit=crop&auto=format"
+              alt="Guindaste em obra de construção civil"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Edifício Comercial Centro</p>
+            </div>
+          </div>
+          <div class="gallery__item" data-title="Torre Residencial Norte" data-desc="Complexo residencial com 80 unidades e áreas de lazer completas.">
+            <img
+              src="https://images.unsplash.com/photo-1580810709956-ea1561ce6bcb?w=600&h=400&fit=crop&auto=format"
+              alt="Torre metálica em construção"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Torre Residencial Norte</p>
+            </div>
+          </div>
+          <div class="gallery__item" data-title="Complexo Industrial Sul" data-desc="Galpão industrial de 5.000 m² com estrutura metálica e cobertura especial.">
+            <img
+              src="https://images.unsplash.com/photo-1776840724505-e659660bfefa?w=600&h=400&fit=crop&auto=format"
+              alt="Canteiro de obras com guindaste"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Complexo Industrial Sul</p>
+            </div>
+          </div>
+          <div class="gallery__item" data-title="Edifício Corporativo Leste" data-desc="Sede corporativa com 6 andares, fachada envidraçada e LEED silver.">
+            <img
+              src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?w=600&h=400&fit=crop&auto=format"
+              alt="Edifício moderno de concreto e vidro"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Edifício Corporativo Leste</p>
+            </div>
+          </div>
+          <div class="gallery__item" data-title="Residencial Alto Padrão" data-desc="Casa residencial de alto padrão com piscina, jardim e acabamentos premium.">
+            <img
+              src="https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?w=600&h=400&fit=crop&auto=format"
+              alt="Casa residencial com varanda e janelas amplas"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Residencial Alto Padrão</p>
+            </div>
+          </div>
+          <div class="gallery__item" data-title="Retrofit Obra Histórica" data-desc="Revitalização de edifício histórico preservando fachada original.">
+            <img
+              src="https://images.unsplash.com/photo-1780185082973-18afb88be420?w=600&h=400&fit=crop&auto=format"
+              alt="Canteiro de obras com andaimes"
+            />
+            <div class="gallery__overlay">
+              <p class="gallery__title">Retrofit Obra Histórica</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CLIENTES ===== -->
+    <section class="section section--navy">
+      <div class="container">
+        <p class="section__eyebrow section__eyebrow--gold">Quem confia na gente</p>
+        <h2 class="section__title section__title--light">Nossos clientes</h2>
+        <p class="section__sub section__sub--light">Empresas e pessoas que escolheram a Velo Engenharia para transformar seus projetos em realidade.</p>
+        <div class="clients">
+          <div class="client">Construtora<br /><strong>Horizonte</strong></div>
+          <div class="client">Grupo<br /><strong>Meridional</strong></div>
+          <div class="client">Imobiliária<br /><strong>Plano Alto</strong></div>
+          <div class="client">Indústrias<br /><strong>Fortex</strong></div>
+          <div class="client">Shopping<br /><strong>Cidade Nova</strong></div>
+          <div class="client">Prefeitura<br /><strong>Municipal</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AGENDA ===== -->
+    <section class="section section--white" id="agenda">
+      <div class="container agenda__wrap">
+        <div class="agenda__text">
+          <p class="section__eyebrow">Agende uma visita</p>
+          <h2 class="section__title">Agenda</h2>
+          <p>Agende uma conversa com nossa equipe técnica. Analisamos seu projeto sem compromisso e apresentamos as melhores soluções para a sua necessidade.</p>
+          <ul class="agenda__info">
+            <li>&#128197; Segunda a sexta, das 8h às 18h</li>
+            <li>&#128205; Atendimento presencial ou online</li>
+            <li>&#9201; Consulta inicial gratuita</li>
+          </ul>
+        </div>
+        <form class="form" id="agendaForm" novalidate>
+          <div class="form__group">
+            <label for="agendaNome">Nome completo *</label>
+            <input type="text" id="agendaNome" name="nome" placeholder="Seu nome" />
+          </div>
+          <div class="form__group">
+            <label for="agendaEmail">E-mail *</label>
+            <input type="email" id="agendaEmail" name="email" placeholder="seu@email.com" />
+          </div>
+          <div class="form__group">
+            <label for="agendaTelefone">Telefone *</label>
+            <input type="tel" id="agendaTelefone" name="telefone" placeholder="(00) 00000-0000" />
+          </div>
+          <div class="form__group">
+            <label for="agendaData">Data preferida *</label>
+            <input type="date" id="agendaData" name="data" />
+          </div>
+          <div class="form__group">
+            <label for="agendaHorario">Horário preferido</label>
+            <select id="agendaHorario" name="horario">
+              <option value="">Selecione um horário</option>
+              <option>08:00 – 10:00</option>
+              <option>10:00 – 12:00</option>
+              <option>14:00 – 16:00</option>
+              <option>16:00 – 18:00</option>
+            </select>
+          </div>
+          <div id="agendaMsg" class="form__message" aria-live="polite"></div>
+          <button type="submit" class="btn btn--primary btn--full">Confirmar Agendamento</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="section section--light" id="contato">
+      <div class="container contato__wrap">
+        <div>
+          <p class="section__eyebrow">Fale conosco</p>
+          <h2 class="section__title">Contato</h2>
+          <p>Entre em contato pela forma que for mais conveniente para você. Nossa equipe está pronta para atendê-lo.</p>
+          <ul class="contato__list">
+            <li>
+              <span class="contato__icon">&#128222;</span>
+              <div>
+                <strong>Telefone</strong>
+                <a href="tel:+5511999999999">(11) 9 9999-9999</a>
+              </div>
+            </li>
+            <li>
+              <span class="contato__icon">&#128140;</span>
+              <div>
+                <strong>E-mail</strong>
+                <a href="mailto:contato@veloengenharia.com.br">contato@veloengenharia.com.br</a>
+              </div>
+            </li>
+            <li>
+              <span class="contato__icon">&#128205;</span>
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. Paulista, 1000 — São Paulo, SP</span>
+              </div>
+            </li>
+            <li>
+              <span class="contato__icon">&#128241;</span>
+              <div>
+                <strong>Redes Sociais</strong>
+                <div class="social-links">
+                  <a href="#" class="social-link">Instagram</a>
+                  <a href="#" class="social-link">LinkedIn</a>
+                  <a href="#" class="social-link">WhatsApp</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <form class="form" id="contatoForm" novalidate>
+          <div class="form__group">
+            <label for="contatoNome">Nome *</label>
+            <input type="text" id="contatoNome" name="nome" placeholder="Seu nome" />
+          </div>
+          <div class="form__group">
+            <label for="contatoEmail">E-mail *</label>
+            <input type="email" id="contatoEmail" name="email" placeholder="seu@email.com" />
+          </div>
+          <div class="form__group">
+            <label for="contatoAssunto">Assunto *</label>
+            <input type="text" id="contatoAssunto" name="assunto" placeholder="Como podemos ajudar?" />
+          </div>
+          <div class="form__group">
+            <label for="contatoMsg">Mensagem *</label>
+            <textarea id="contatoMsg" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+          </div>
+          <div id="contatoFeedback" class="form__message" aria-live="polite"></div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== ORÇAMENTO ===== -->
+    <section class="section section--navy" id="orcamento">
+      <div class="container orcamento__wrap">
+        <div class="orcamento__text">
+          <p class="section__eyebrow section__eyebrow--gold">Solicite agora</p>
+          <h2 class="section__title section__title--light">Orçamento<br />sem compromisso</h2>
+          <p style="color: rgba(255,255,255,0.8);">Preencha o formulário e nossa equipe entrará em contato em até 24 horas com uma proposta personalizada para o seu projeto.</p>
+        </div>
+        <form class="form form--dark" id="orcamentoForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="orcNome">Nome completo *</label>
+              <input type="text" id="orcNome" name="nome" placeholder="Seu nome" />
+            </div>
+            <div class="form__group">
+              <label for="orcTelefone">Telefone *</label>
+              <input type="tel" id="orcTelefone" name="telefone" placeholder="(00) 00000-0000" />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="orcEmail">E-mail *</label>
+            <input type="email" id="orcEmail" name="email" placeholder="seu@email.com" />
+          </div>
+          <div class="form__group">
+            <label for="orcServico">Tipo de serviço *</label>
+            <select id="orcServico" name="servico">
+              <option value="">Selecione o tipo de serviço</option>
+              <option>Construção residencial</option>
+              <option>Construção comercial</option>
+              <option>Construção industrial</option>
+              <option>Reforma e ampliação</option>
+              <option>Projeto de engenharia</option>
+              <option>Consultoria técnica</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="orcDescricao">Descrição da necessidade *</label>
+            <textarea id="orcDescricao" name="descricao" rows="5" placeholder="Descreva brevemente o seu projeto ou necessidade..."></textarea>
+          </div>
+          <div id="orcFeedback" class="form__message" aria-live="polite"></div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Solicitação</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ASIDE PATROCINADORES ===== -->
+  <aside class="sponsors">
+    <div class="container">
+      <p class="sponsors__label">Parceiros &amp; Patrocinadores</p>
+      <div class="sponsors__logos">
+        <span class="sponsor-logo">Parceiro A</span>
+        <span class="sponsor-logo">Parceiro B</span>
+        <span class="sponsor-logo">Parceiro C</span>
+        <span class="sponsor-logo">Parceiro D</span>
+        <span class="sponsor-logo">Parceiro E</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#inicio" class="logo">
+          <span class="logo__velo">VELO</span>
+          <span class="logo__eng">ENGENHARIA</span>
+        </a>
+        <p class="footer__tagline">Construindo o futuro com precisão e confiança.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#contato">Contato</a>
+        <a href="#orcamento">Orçamento</a>
+      </nav>
+      <p class="footer__copy">&copy; 2025 Velo Engenharia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">&times;</button>
+    <div class="lightbox__content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox__caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
