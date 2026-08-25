@@ -709,7 +709,7 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  background: var(--white);
+  background: var(black);
   padding: 40px;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
@@ -755,7 +755,7 @@ ul {
   font-family: 'Montserrat', sans-serif;
   font-size: 0.9rem;
   color: var(--navy);
-  background: #F8FAFC;
+  background: #ffffff;
   outline: none;
   transition: all var(--transition);
 }
@@ -765,7 +765,7 @@ ul {
 .form--dark .form__group textarea {
   background: rgba(255,255,255,0.05);
   border-color: rgba(255,255,255,0.12);
-  color: var(--white);
+  color: var(black);
 }
 
 .form--dark .form__group input::placeholder,
